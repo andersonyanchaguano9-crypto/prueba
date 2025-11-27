@@ -1,0 +1,39 @@
+ion-card {
+  margin: 16px;
+
+  ion-card-title {
+    font-size: 24px;
+    font-weight: 700;
+  }
+
+  ion-item {
+    --padding-start: 0;
+    --inner-padding-end: 0;
+    margin-bottom: 16px;
+
+    ion-icon {
+      color: var(--ion-color-primary);
+      font-size: 24px;
+      margin-right: 16px;
+    }
+
+    ion-label {
+      h3 {
+        font-weight: 600;
+        font-size: 14px;
+        color: var(--ion-color-medium);
+        margin-bottom: 4px;
+      }
+
+      p {
+        font-size: 16px;
+        color: var(--ion-color-dark);
+        margin: 2px 0;
+
+        strong {
+          font-weight: 600;
+        }
+      }
+    }
+  }
+}
